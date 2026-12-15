@@ -42,4 +42,4 @@ This ensures that secrets are only accessible during the automation job executio
   * https://docs.google.com/presentation/d/1234567890/[ABU | Ansible + Vault 101]
   * https://docs.google.com/presentation/d/1234567890/[ABU | Ansible + Vault 201]
 - *Documentation:* Available in official AAP 2.7 documentation
-- *Webinar (June 16 @ 10 am EDT):* https://www.redhat.com/en/events/webinar/applying-zero-trust-principles-automation-hashicorp-vault[Applying zero trust principles to automation with HashiCorp Vault]
+- *Webinar (June 16 @ 10 am EDT):* https://www.redhat.com/en/events/webinar/applying-zero-trust-principles-to-automation-with-hashicorp-vault[Applying zero trust principles to automation with HashiCorp Vault]

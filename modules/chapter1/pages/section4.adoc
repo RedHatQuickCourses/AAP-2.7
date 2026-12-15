@@ -58,7 +58,7 @@ The new *Automation dashboard* can be accessed directly within the platform UI a
 - *Securely report and share your data*
 - *New! Integration within the Ansible Automation Platform UI*
 
-NOTE: Customers with multiple AAP deployments/clusters are encouraged to use the https://access.redhat.com/articles/7102421[automation dashboard utility deployment on RHEL 9/10] or integrate service with internal BI tools.
+NOTE: Customers with multiple AAP deployments/clusters are encouraged to use the https://access.redhat.com/articles/7136383[automation dashboard utility deployment on RHEL 9/10] or integrate service with internal BI tools.
 
 === Self-Service Portal Enhancements
 
